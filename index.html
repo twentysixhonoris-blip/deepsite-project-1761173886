@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Honoris - La famille qui compte</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap');
+        
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            color: #e6e6e6;
+            min-height: 100vh;
+        }
+        
+        .hero-gradient {
+            background: linear-gradient(135deg, rgba(26, 26, 46, 0.9) 0%, rgba(22, 33, 62, 0.9) 100%), url('https://images.unsplash.com/photo-1518655048521-f130df041f66?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80') no-repeat center center;
+            background-size: cover;
+        }
+        
+        .discord-btn {
+            background: #5865F2;
+            transition: all 0.3s ease;
+        }
+        
+        .discord-btn:hover {
+            background: #4752C4;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(88, 101, 242, 0.3);
+        }
+        
+        .feature-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s ease;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-5px);
+            background: rgba(255, 255, 255, 0.1);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        }
+        
+        .family-section {
+            background: linear-gradient(135deg, rgba(22, 33, 62, 0.9) 0%, rgba(26, 26, 46, 0.9) 100%), url('https://images.unsplash.com/photo-1529333166437-7750a6dd5a70?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1469&q=80') no-repeat center center;
+            background-size: cover;
+        }
+        
+        .join-pulse {
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0% {
+                box-shadow: 0 0 0 0 rgba(88, 101, 242, 0.7);
+            }
+            70% {
+                box-shadow: 0 0 0 15px rgba(88, 101, 242, 0);
+            }
+            100% {
+                box-shadow: 0 0 0 0 rgba(88, 101, 242, 0);
+            }
+        }
+        
+        .testimonial-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(5px);
+            border-left: 4px solid #5865F2;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="bg-gray-900 bg-opacity-80 backdrop-filter backdrop-blur-lg fixed w-full z-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0">
+                        <span class="text-white font-bold text-xl">Honoris</span>
+                    </div>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-4">
+                        <a href="#home" class="text-gray-300 hover:text-white px-3 py-2 rounded-md text-sm font-medium">Accueil</a>
+                        <a href="#about" class="text-gray-300 hover:text-white px-3 py-2 rounded-md text-sm font-medium">Notre famille</a>
+                        <a href="#features" class="text-gray-300 hover:text-white px-3 py-2 rounded-md text-sm font-medium">Ce que nous offrons</a>
+                        <a href="#join" class="text-gray-300 hover:text-white px-3 py-2 rounded-md text-sm font-medium">Nous rejoindre</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-gradient pt-32 pb-20 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto">
+            <div class="md:flex md:items-center md:justify-between">
+                <div class="md:w-1/2 mb-10 md:mb-0">
+                    <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight mb-6">
+                        Bienvenue dans <span class="text-indigo-400">la famille</span> Honoris
+                    </h1>
+                    <p class="text-lg md:text-xl text-gray-300 mb-8">
+                        Un endroit où vivre des aventures, partager des moments uniques et trouver des amis qui deviendront ta seconde famille. Une fois rentré, c'est la belle vie qui commence...
+                    </p>
+                    <div class="flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                        <a href="https://discord.gg/3ZbeQcK" class="discord-btn text-white px-8 py-4 rounded-lg font-semibold text-lg flex items-center justify-center">
+                            <i class="fab fa-discord mr-3 text-2xl"></i> Rejoindre notre Discord
+                        </a>
+                    </div>
+                </div>
+                <div class="md:w-1/2 flex justify-center">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1577563908411-5077b6dc7624?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Groupe d'amis" class="rounded-xl shadow-2xl w-full max-w-md border-2 border-indigo-500">
+                        <div class="absolute -bottom-5 -right-5 bg-indigo-600 text-white px-4 py-2 rounded-lg shadow-lg">
+                            <span class="font-bold">Famille depuis 2021</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Family Section -->
+    <section id="about" class="family-section py-20 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Plus qu'un serveur, <span class="text-indigo-400">une famille</span></h2>
+                <p class="max-w-3xl mx-auto text-lg text-gray-300">
+                    Nous ne laissons pas tout le monde entrer, mais une fois que tu fais partie de la famille, tu trouveras des gens qui te comprennent mieux que ta propre famille.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="feature-card p-8 rounded-xl">
+                    <div class="text-indigo-400 mb-4">
+                        <i class="fas fa-users text-4xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Retrouve tes amis</h3>
+                    <p class="text-gray-300">
+                        Après les cours ou le travail, viens discuter avec des gens qui partagent tes passions et tes centres d'intérêt.
+                    </p>
+                </div>
+                
+                <div class="feature-card p-8 rounded-xl">
+                    <div class="text-indigo-400 mb-4">
+                        <i class="fas fa-comments text-4xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Parle de tout</h3>
+                    <p class="text-gray-300">
+                        Obtenez des avis constructifs sur n'importe quel sujet, des conseils précieux et un soutien inconditionnel.
+                    </p>
+                </div>
+                
+                <div class="feature-card p-8 rounded-xl">
+                    <div class="text-indigo-400 mb-4">
+                        <i class="fas fa-gamepad text-4xl"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Jeux privés</h3>
+                    <p class="text-gray-300">
+                        Nous organisons régulièrement des sessions de jeux privés où seuls les membres de la famille sont invités.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="py-20 px-4 sm:px-6 lg:px-8 bg-gray-900 bg-opacity-50">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Ce que nous <span class="text-indigo-400">offrons</span></h2>
+                <p class="max-w-3xl mx-auto text-lg text-gray-300">
+                    Une communauté soudée où chacun trouve sa place et peut s'épanouir.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <div class="mb-8">
+                        <div class="flex items-start mb-4">
+                            <div class="bg-indigo-600 p-2 rounded-full mr-4">
+                                <i class="fas fa-check text-white"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold mb-2">Ambiance familiale</h3>
+                                <p class="text-gray-300">
+                                    Une atmosphère chaleureuse où chacun est accepté tel qu'il est, sans jugement.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mb-8">
+                        <div class="flex items-start mb-4">
+                            <div class="bg-indigo-600 p-2 rounded-full mr-4">
+                                <i class="fas fa-check text-white"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold mb-2">Événements exclusifs</h3>
+                                <p class="text-gray-300">
+                                    Soirées jeux, tournois, et activités réservées aux membres de la famille Honoris.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="mb-8">
+                        <div class="flex items-start mb-4">
+                            <div class="bg-indigo-600 p-2 rounded-full mr-4">
+                                <i class="fas fa-check text-white"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-xl font-bold mb-2">Support 24/7</h3>
+                                <p class="text-gray-300">
+                                    Quel que soit le moment, tu trouveras toujours quelqu'un pour t'écouter et t'aider.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="relative">
+                    <img src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80" alt="Personnes qui discutent" class="rounded-xl shadow-2xl w-full border-2 border-indigo-500">
+                    <div class="absolute -bottom-5 -left-5 bg-indigo-600 text-white px-4 py-2 rounded-lg shadow-lg">
+                        <span class="font-bold">+100 membres actifs</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="py-20 px-4 sm:px-6 lg:px-8 bg-gray-800">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Ce que disent <span class="text-indigo-400">nos membres</span></h2>
+                <p class="max-w-3xl mx-auto text-lg text-gray-300">
+                    Les témoignages de ceux qui ont trouvé leur place dans la famille Honoris.
+                </p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="testimonial-card p-8 rounded-lg">
+                    <div class="flex items-center mb-4">
+                        <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Avatar" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-bold">Sarah</h4>
+                            <p class="text-gray-400 text-sm">Membre depuis 2022</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 italic">
+                        "Honoris m'a sauvé la vie. Après une journée difficile, je sais que je peux compter sur eux pour me remonter le moral."
+                    </p>
+                </div>
+                
+                <div class="testimonial-card p-8 rounded-lg">
+                    <div class="flex items-center mb-4">
+                        <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="Avatar" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-bold">Thomas</h4>
+                            <p class="text-gray-400 text-sm">Membre depuis 2021</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 italic">
+                        "Les soirées jeux sont incroyables ! J'ai rencontré mes meilleurs amis ici, c'est vraiment devenu ma seconde famille."
+                    </p>
+                </div>
+                
+                <div class="testimonial-card p-8 rounded-lg">
+                    <div class="flex items-center mb-4">
+                        <img src="https://randomuser.me/api/portraits/women/68.jpg" alt="Avatar" class="w-12 h-12 rounded-full mr-4">
+                        <div>
+                            <h4 class="font-bold">Léa</h4>
+                            <p class="text-gray-400 text-sm">Nouveau membre</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-300 italic">
+                        "Je suis arrivée il y a un mois et je me sens déjà comme chez moi. Tout le monde est tellement accueillant et bienveillant !"
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Join Section -->
+    <section id="join" class="py-20 px-4 sm:px-6 lg:px-8 bg-indigo-900 bg-opacity-30">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Prêt à <span class="text-indigo-400">nous rejoindre</span> ?</h2>
+                <p class="max-w-3xl mx-auto text-lg text-gray-300">
+                    La famille Honoris t'attend avec impatience. Rejoins-nous dès maintenant et commence ton aventure !
+                </p>
+            </div>
+            
+            <div class="max-w-2xl mx-auto bg-gray-800 bg-opacity-50 rounded-xl p-8 text
+</body>
+</html>
